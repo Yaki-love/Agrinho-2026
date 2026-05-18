@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFazenda - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌱 EcoFazenda: Agro Forte e Sustentável</h1>
+        <p>Encontre o equilíbrio entre produzir e proteger o meio ambiente!</p>
+    </header>
+
+    <main class="game-container">
+        <section class="dashboard">
+            <div class="stat-box">Moedas: <span id="moedas">10</span> 🪙</div>
+            <div class="stat-box">Sustentabilidade: <span id="sustentabilidade">100</span>% 🌿</div>
+            <div class="stat-box">Alfaces no Estoque: <span id="estoque">0</span> 🥬</div>
+        </section>
+
+        <section class="fazenda-area">
+            <div class="controles">
+                <h3>Ações de Manejo</h3>
+                <button id="btn-preparar">1. Preparar Solo (Adubo Orgânico)</button>
+                <button id="btn-plantar" disabled>2. Plantar Alface (-2 Moedas)</button>
+                <button id="btn-irrigar" disabled>3. Irrigar (Gotejamento Inteligente)</button>
+                <button id="btn-colher" disabled>4. Colher Alface</button>
+            </div>
+
+            <div class="campo-visual">
+                <div id="status-solo" class="status-texto">Solo: Seco e sem preparo</div>
+                <div id="crescimento-texto" class="status-texto">Crescimento: 0%</div>
+                <div id="progresso-barra-container">
+                    <div id="progresso-barra"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="feira-area">
+            <h3>🎪 Feira Comunitária</h3>
+            <p>Venda seus produtos sustentáveis por um preço melhor!</p>
+            <button id="btn-vender">Vender Alface (+5 Moedas)</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Desenvolvido para o Concurso Agrinho 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
